@@ -1,0 +1,12 @@
+- name: book-lecture-shop
+  url: https://github.com/jsy-codes/book-lecture-shop
+  desc: 책을 사면 연결된 온라인 강의를 볼 수 있는 쇼핑몰 서버(Java 21, Spring Boot, JPA, MySQL, Redis). 주문·재고·결제의 정합성, 동시성, 쿼리 성능을 직접 재현하고 숫자로 확인하며 고쳤습니다.
+  box: true
+# 새 프로젝트나 주제는 같은 형식으로 추가한다. 예:
+# - name: flowork
+#   url: https://github.com/jsy-codes/flowork
+#   desc: 실시간 협업과 기여 측정 플랫폼.
+#   box: true
+# - name: 알고리즘
+#   desc: 풀이와 정리.
+#   box: false

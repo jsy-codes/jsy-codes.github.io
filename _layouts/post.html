@@ -7,16 +7,17 @@ layout: default
     <h1 class="post-title p-name" itemprop="name headline">{{ page.title | escape }}</h1>
     <p class="post-meta">
       <time class="dt-published" datetime="{{ page.date | date_to_xmlschema }}" itemprop="datePublished">{{ page.date | date: "%Y-%m-%d" }}</time>
-      {%- for c in page.categories %} · <a href="{{ '/categories/' | relative_url }}#{{ c | slugify: 'raw' }}">{{ c }}</a>{% endfor -%}
+      {%- for c in page.categories %} · {% if forloop.first %}<a href="{{ '/categories/' | relative_url }}#{{ c | slugify: 'raw' }}">{{ c }}</a>{% else %}{{ c }}{% endif %}{% endfor -%}
     </p>
   </header>
 
+  {%- for pr in site.data.projects %}{% if pr.box and page.categories contains pr.name %}
   <aside class="project-box">
-    <strong>이 글은 개인 프로젝트 <a href="https://github.com/jsy-codes/book-lecture-shop">book-lecture-shop</a> 재설계 기록입니다.</strong>
-    책을 사면 연결된 온라인 강의를 볼 수 있는 쇼핑몰 서버(Java 21, Spring Boot, JPA, MySQL, Redis)이고,
-    주문·재고·결제의 정합성, 동시성, 쿼리 성능을 직접 재현하고 숫자로 확인하며 고쳤습니다.
+    <strong>이 글은 프로젝트 {% if pr.url %}<a href="{{ pr.url }}">{{ pr.name }}</a>{% else %}{{ pr.name }}{% endif %} 기록입니다.</strong>
+    {{ pr.desc }}
     <a href="{{ '/categories/' | relative_url }}">전체 글 보기</a>
   </aside>
+  {% endif %}{% endfor -%}
 
   <div class="post-content e-content" itemprop="articleBody">
     {{ content }}

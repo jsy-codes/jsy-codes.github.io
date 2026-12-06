@@ -1,8 +1,8 @@
 ---
 layout: post
 title: "재설계 5-2: 인덱스, keyset 페이징, 응답 크기"
-date: 2027-01-13 10:12:49 +0900
-categories: [성능]
+date: 2027-01-02 10:12:49 +0900
+categories: [book-lecture-shop, 성능]
 description: "인덱스를 추가했는데 오히려 느려진 원인을 EXPLAIN으로 찾고, keyset 페이징과 응답 크기 문제를 다룬 기록."
 tags: [인덱스, keyset 페이징, EXPLAIN]
 render_with_liquid: false

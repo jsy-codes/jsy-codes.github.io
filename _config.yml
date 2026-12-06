@@ -12,7 +12,8 @@ theme: minima
 header_pages:
   - about.md
   - categories.md
-category_order: [보안, 인프라, 도메인 설계, 동시성, 결제, 성능]
+project_order: [book-lecture-shop, flowork, 알고리즘]
+topic_order: [보안, 인프라, 도메인 설계, 동시성, 결제, 성능]
 minima:
   skin: auto
   social_links:

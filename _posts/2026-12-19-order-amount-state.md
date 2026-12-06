@@ -1,8 +1,8 @@
 ---
 layout: post
 title: "재설계 2-3: 주문 금액과 할인 저장, 주문 상태 전이"
-date: 2026-12-22 09:27:19 +0900
-categories: [도메인 설계]
+date: 2026-12-19 09:27:19 +0900
+categories: [book-lecture-shop, 도메인 설계]
 description: "계산만 하던 할인을 저장하고, @Builder 경고가 가리킨 버그를 고치고, 주문 상태 전이 규칙을 enum에 가둔 과정."
 tags: [주문, 상태 전이, JPA]
 render_with_liquid: false

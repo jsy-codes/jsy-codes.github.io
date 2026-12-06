@@ -1,8 +1,8 @@
 ---
 layout: post
 title: "재설계 4-2: 응답을 잃은 결제, 주문 만료, 결제 동시성 측정"
-date: 2027-01-07 08:46:58 +0900
-categories: [결제]
+date: 2026-12-29 08:46:58 +0900
+categories: [book-lecture-shop, 결제]
 description: "응답을 잃은 결제를 PG 조회로 확정하고, 실패한 보상을 재시도하고, 만료와 같은 키 동시 결제를 측정한 기록."
 tags: [멱등성, 보상 트랜잭션, 동시성]
 render_with_liquid: false

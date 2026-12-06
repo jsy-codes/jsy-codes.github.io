@@ -1,8 +1,8 @@
 ---
 layout: post
 title: "재설계 1-1: MySQL을 Docker Compose로 띄우고 Flyway로 스키마 관리하기"
-date: 2026-12-10 09:37:18 +0900
-categories: [인프라]
+date: 2026-12-11 09:37:18 +0900
+categories: [book-lecture-shop, 인프라]
 description: "H2를 걷어내고 MySQL을 도입하고, 시드 데이터 중복 삽입을 막고, Flyway와 ddl-auto validate로 스키마를 코드로 관리한 과정."
 tags: [MySQL, Flyway, Docker]
 render_with_liquid: false

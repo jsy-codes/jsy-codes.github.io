@@ -1,8 +1,8 @@
 ---
 layout: post
 title: "재설계 3-1: 재고 동시성을 먼저 재현하고 락 방식을 갈아 끼우기"
-date: 2026-12-28 10:02:16 +0900
-categories: [동시성]
+date: 2026-12-23 10:02:16 +0900
+categories: [book-lecture-shop, 동시성]
 description: "재고 초과 판매를 테스트로 재현하고 비관적 락, 조건부 UPDATE, 낙관적 락을 같은 조건으로 비교한 과정."
 tags: [동시성, 비관적 락, 낙관적 락]
 render_with_liquid: false
