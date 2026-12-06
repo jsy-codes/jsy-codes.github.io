@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "재설계 4-1: 결제의 바탕과 PG 호출을 트랜잭션 밖에 두기"
-date: 2026-12-27 10:41:36 +0900
+date: 2026-12-17 10:41:36 +0900
 categories: [book-lecture-shop, 결제]
 description: "결제 스키마와 상태 전이, 가짜 PG, 그리고 결제를 세 구간으로 나눠 PG 호출을 트랜잭션 밖에 둔 설계."
 tags: [결제, 트랜잭션, 설계]

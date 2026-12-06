@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "재설계 0-2: 회원 목록 노출 제거, CSRF 재활성화, 그리고 점검 체크리스트"
-date: 2026-12-09 09:14:56 +0900
+date: 2026-12-08 09:14:56 +0900
 categories: [book-lecture-shop, 보안]
 description: "전체 회원 목록 노출, 중복 엔드포인트, CSRF와 역할 기반 인가를 고치고 새 레포를 받았을 때 쓰는 점검표를 만들었다."
 tags: [CSRF, 인가, 체크리스트]

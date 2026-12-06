@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "재설계 2-4: 여러 상품 주문과 장바구니, 그리고 단계 2 정리"
-date: 2026-12-21 09:24:15 +0900
+date: 2026-12-14 09:24:15 +0900
 categories: [book-lecture-shop, 도메인 설계]
 description: "여러 상품을 한 번에 주문하고 장바구니를 만들며 URL을 정리하고 단계 2를 마무리한 기록."
 tags: [주문, 장바구니, REST]

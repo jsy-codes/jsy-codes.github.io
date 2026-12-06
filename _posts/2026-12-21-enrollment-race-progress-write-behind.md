@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "재설계 6: 수강권 동시성과 진도 저장 (Redis write-behind)"
-date: 2027-01-04 10:11:10 +0900
+date: 2026-12-21 10:11:10 +0900
 categories: [book-lecture-shop, 성능]
 description: "수강권 부여와 회수의 경쟁 조건을 고치고, 5초마다 오는 진도 저장을 Redis write-behind와 캐시로 개선하며 측정한 기록."
 tags: [Redis, write-behind, 캐시]

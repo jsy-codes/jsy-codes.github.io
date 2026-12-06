@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "재설계 2-1: 수강권 모델을 정하고 주문과 연결하기"
-date: 2026-12-15 08:51:55 +0900
+date: 2026-12-11 08:51:55 +0900
 categories: [book-lecture-shop, 도메인 설계]
 description: "상품 모델을 ADR로 정하고, 수강권 엔티티와 마이그레이션, 기존 주문 이관, 주문 시 부여와 회수를 구현한 기록."
 tags: [JPA, ADR, 수강권]
