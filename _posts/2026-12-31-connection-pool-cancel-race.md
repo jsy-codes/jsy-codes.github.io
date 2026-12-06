@@ -2,6 +2,7 @@
 layout: post
 title: "재설계 3-2: 30초 멈춤의 원인(커넥션 풀 고갈)과 동시 취소"
 date: 2026-12-31 09:48:16 +0900
+categories: [동시성]
 description: "동시 주문이 풀 크기를 넘으면 30초 멈추는 원인을 찾고, 이중 취소와 동시 취소를 주문 행과 상품 행 잠금으로 풀었다."
 tags: [커넥션 풀, 동시성, 락]
 render_with_liquid: false

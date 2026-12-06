@@ -2,6 +2,7 @@
 layout: post
 title: "재설계 1-2: Testcontainers와 GitHub Actions CI로 테스트 기반 만들기"
 date: 2026-12-14 09:18:52 +0900
+categories: [인프라]
 description: "테스트가 스스로 MySQL을 띄우게 하고, 보안 수정을 테스트로 고정하고, CI를 붙이며 만난 문제들."
 tags: [Testcontainers, GitHub Actions, 테스트]
 render_with_liquid: false

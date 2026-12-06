@@ -6,8 +6,13 @@ lang: ko
 timezone: Asia/Seoul
 # 날짜가 미래인 글은 빌드에 포함하지 않는다. 워크플로가 매시간 다시 빌드하므로 정해 둔 시각 이후 첫 빌드에 공개된다.
 future: false
+permalink: /:year/:month/:day/:title/
 
 theme: minima
+header_pages:
+  - about.md
+  - categories.md
+category_order: [보안, 인프라, 도메인 설계, 동시성, 결제, 성능]
 minima:
   skin: auto
   social_links:

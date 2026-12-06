@@ -2,6 +2,7 @@
 layout: post
 title: "재설계 5-1: N+1을 숫자로 확인하고 DTO 조회로 줄이기"
 date: 2027-01-08 08:06:53 +0900
+categories: [성능]
 description: "주문 목록 쿼리 1,102문(N+1)을 확인하고, 컬렉션 fetch join의 함정을 지나 DTO 조회로 2문으로 줄인 과정."
 tags: [N+1, QueryDSL, JPA]
 render_with_liquid: false

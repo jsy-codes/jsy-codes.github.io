@@ -2,6 +2,7 @@
 layout: post
 title: "재설계 0-1: 환경 정리와 설정 분리, 그리고 주문 취소 IDOR"
 date: 2026-12-07 10:18:51 +0900
+categories: [보안]
 description: "실행 권한, 커밋된 DB 파일, 하드코딩된 설정을 정리하고 주문 취소의 소유권 검사(IDOR)를 고친 기록."
 tags: [Spring Security, IDOR, 환경설정]
 render_with_liquid: false

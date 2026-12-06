@@ -1,0 +1,20 @@
+---
+---
+@import "minima";
+
+.project-box {
+  margin: 1rem 0 1.5rem;
+  padding: 0.8rem 1rem;
+  border-left: 4px solid #2a7ae2;
+  background: rgba(42, 122, 226, 0.08);
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+.post-nav {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-top: 2rem;
+  font-size: 0.9rem;
+}
+.cat-chips a { margin-right: 0.6rem; }
