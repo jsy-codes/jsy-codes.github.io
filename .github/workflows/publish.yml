@@ -1,0 +1,30 @@
+name: Publish scheduled post
+
+on:
+  schedule:
+    - cron: "47 1 * * *"   # 매일 한국시간 10:47
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    env:
+      TZ: Asia/Seoul
+    steps:
+      - uses: actions/checkout@v4
+      - name: Move due posts and push
+        run: |
+          git config user.name "jsy-codes"
+          git config user.email "port9746@gmail.com"
+          today=$(date +%F)
+          shopt -s nullglob
+          for f in _scheduled/*.md; do
+            name=$(basename "$f")
+            if [[ "${name:0:10}" > "$today" ]]; then continue; fi
+            git mv "$f" "_posts/$name"
+            git commit -m "post: ${name%.md}"
+          done
+          git push
