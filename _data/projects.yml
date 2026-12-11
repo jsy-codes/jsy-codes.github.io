@@ -2,6 +2,10 @@
   url: https://github.com/jsy-codes/book-lecture-shop
   desc: 책을 사면 연결된 온라인 강의를 볼 수 있는 쇼핑몰 서버(Java 21, Spring Boot, JPA, MySQL, Redis). 주문·재고·결제의 정합성, 동시성, 쿼리 성능을 직접 재현하고 숫자로 확인하며 고쳤습니다.
   box: true
+- name: flowork
+  url: https://github.com/jsy-codes/flowork
+  desc: 채팅, Task, 활동 기록을 하나의 흐름으로 묶어 팀 기여를 자동으로 기록하는 협업 플랫폼(Java 17, Spring Boot, WebSocket, MySQL, Redis, React). 집계가 틀리던 문제와 인증·권한 구멍을 찾아 테스트로 고정한 기록입니다.
+  box: true
 # 새 프로젝트나 주제는 같은 형식으로 추가한다. 예:
 # - name: flowork
 #   url: https://github.com/jsy-codes/flowork
