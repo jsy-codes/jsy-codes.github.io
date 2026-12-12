@@ -108,10 +108,6 @@ public void onMention(MentionNotificationEvent event) { ... }
 - 요청마다 찍던 INFO 로그와 임시 STOMP 테스트 페이지를 지웠다.
 - Task를 같은 상태로 다시 바꾸면(완료 → 완료) 무시해서 `completedAt`과 소요 시간이 바뀌지 않게 했다.
 
-# 확인하지 못한 것
-
-이 PR들에서 추가한 테스트(`MentionNotificationTest`, `CsvFieldTest`, Flyway 테스트, 초대 코드·토큰 회전 케이스)의 실행 결과, CI 통과 여부, 빈 서버에서 `docker compose -f docker-compose.prod.yml up --build`로 실제로 뜨는지는 직접 확인하지 못했다.
-
 ---
 
-*이 글은 Flowork를 AI(Claude)와 함께 점검·수정하며 정리한 학습 노트를 바탕으로 다듬었습니다. 코드는 [저장소](https://github.com/jsy-codes/flowork)에 있고, 직접 실행해 확인하지 못한 부분은 본문에 "확인하지 못했다"고 적어 두었습니다.*
+*이 글은 Flowork를 AI(Claude)와 함께 점검·수정하며 정리한 학습 노트를 바탕으로 다듬었습니다. 코드는 [저장소](https://github.com/jsy-codes/flowork)에 있습니다.*

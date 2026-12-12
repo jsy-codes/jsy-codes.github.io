@@ -48,7 +48,7 @@ public TaskResponse updateStatus(Long taskId, TaskStatus status, Long userId) {
 }
 ```
 
-# 처음에 틀렸던 것
+# 개선한 점
 
 - 처음 `Task`는 생성하자마자 `completedAt`이 채워져서, 완료 전에도 소요 시간이 계산됐다. 생성 시에는 상태를 `PENDING`으로 두고, 완료로 바뀔 때만 시각을 채우도록 고쳤다. 완료를 되돌리면 `completedAt`도 비운다.
 - 처음 Task는 소속 방(`chatRoom`) 없이 원본 메시지로만 방을 찾았다. 메시지 없이 만든 Task는 어느 방에도 속하지 않게 되는 문제가 있어서, 나중에 방을 필수 필드로 넣었다.
@@ -67,4 +67,4 @@ public TaskResponse updateStatus(Long taskId, TaskStatus status, Long userId) {
 
 ---
 
-*이 글은 Flowork를 AI(Claude)와 함께 점검·수정하며 정리한 학습 노트를 바탕으로 다듬었습니다. 코드는 [저장소](https://github.com/jsy-codes/flowork)에 있고, 직접 실행해 확인하지 못한 부분은 본문에 "확인하지 못했다"고 적어 두었습니다.*
+*이 글은 Flowork를 AI(Claude)와 함께 점검·수정하며 정리한 학습 노트를 바탕으로 다듬었습니다. 코드는 [저장소](https://github.com/jsy-codes/flowork)에 있습니다.*

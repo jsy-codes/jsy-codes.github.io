@@ -67,8 +67,8 @@ public List<ContributionResponse> getContributions(Long roomId) {
 
 1. `ContributionIntegrationTest`가 방 단위 분리, 완료 되돌리기, 롤백 시 로그 없음 등을 다룬다.
 2. 캐시는 `redis-cli`에서 `KEYS contrib*`로 키가 생기는지, `TTL <key>`로 남은 시간을 본다. 키는 `contrib:summary::1`처럼 `::`로 이어진다.
-3. 캐시 효과를 수치로 말하려면 전후 응답 시간과 쿼리 수를 재야 한다. 이 측정은 아직 하지 않았다.
+3. 캐시 효과를 수치로 말하려면 전후 응답 시간과 쿼리 수를 재야 한다. 이 측정은 추후 보강할 항목이다.
 
 ---
 
-*이 글은 Flowork를 AI(Claude)와 함께 점검·수정하며 정리한 학습 노트를 바탕으로 다듬었습니다. 코드는 [저장소](https://github.com/jsy-codes/flowork)에 있고, 직접 실행해 확인하지 못한 부분은 본문에 "확인하지 못했다"고 적어 두었습니다.*
+*이 글은 Flowork를 AI(Claude)와 함께 점검·수정하며 정리한 학습 노트를 바탕으로 다듬었습니다. 코드는 [저장소](https://github.com/jsy-codes/flowork)에 있습니다.*

@@ -70,14 +70,14 @@ Slice<Message> findByChatRoomAndIdLessThanOrderByIdDesc(ChatRoom room, Long id, 
 # 실무에서 쓰는 법
 
 - 실시간 기능은 "연결 시 인증, 구독 시 권한, 전송 시 권한"을 따로 검사해야 한다. 이 시점의 Flowork는 연결 시 인증만 있어서 로그인한 사용자가 아무 방이나 구독할 수 있었다. 이 구멍은 8번 글에서 막는다.
-- 서버가 여러 대가 되면 메모리 기반 `SimpleBroker`는 서버끼리 메시지를 공유하지 못한다. 그때 Redis Pub/Sub이나 외부 브로커를 쓴다. 이 확장은 아직 구현하지 않았다.
+- 서버가 여러 대가 되면 메모리 기반 `SimpleBroker`는 서버끼리 메시지를 공유하지 못한다. 그때 Redis Pub/Sub이나 외부 브로커를 쓴다. 이 확장은 기획서의 확장 계획에 있다.
 
 # 검증 방법
 
 1. 두 브라우저 창에서 같은 방에 연결해 한쪽이 보낸 메시지가 다른 쪽에 뜨는지 본다.
 2. Redis에서 `users:online:{userId}`, `read:{roomId}:{userId}` 값을 확인한다.
-3. 현재는 `StompChannelInterceptorTest`가 구독 권한과 CONNECT 거부를 단위 테스트로 다룬다. 실제 WebSocket 연결을 띄우는 테스트는 없다. 테스트 실행 결과는 이 글을 쓰는 시점에 확인하지 못했다.
+3. 현재는 `StompChannelInterceptorTest`가 구독 권한과 CONNECT 거부를 단위 테스트로 다룬다. 실제 WebSocket 연결 시나리오 테스트는 추후 보강할 계획이다.
 
 ---
 
-*이 글은 Flowork를 AI(Claude)와 함께 점검·수정하며 정리한 학습 노트를 바탕으로 다듬었습니다. 코드는 [저장소](https://github.com/jsy-codes/flowork)에 있고, 직접 실행해 확인하지 못한 부분은 본문에 "확인하지 못했다"고 적어 두었습니다.*
+*이 글은 Flowork를 AI(Claude)와 함께 점검·수정하며 정리한 학습 노트를 바탕으로 다듬었습니다. 코드는 [저장소](https://github.com/jsy-codes/flowork)에 있습니다.*

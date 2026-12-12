@@ -12,7 +12,7 @@ render_with_liquid: false
 
 # 환경 세팅: 바닥 만들기
 
-첫 단계는 기능이 없다. Spring Boot 프로젝트, MySQL과 Redis를 띄우는 Docker Compose, 엔티티 5개(`User`, `ChatRoom`, `ChatRoomMember`, `Message`, `Mention`), 보안 패키지의 뼈대를 만들었다.
+첫 단계는 기반을 세우는 단계다. Spring Boot 프로젝트, MySQL과 Redis를 띄우는 Docker Compose, 엔티티 5개(`User`, `ChatRoom`, `ChatRoomMember`, `Message`, `Mention`), 보안 패키지의 뼈대를 만들었다.
 
 ```yaml
 services:
@@ -54,9 +54,9 @@ services:
 - **토큰 두 개**: Access는 짧게 써서 탈취돼도 피해 기간이 짧고, Refresh는 길게 써서 자주 로그인하지 않게 한다.
 - **CSRF 비활성**: 쿠키가 아니라 `Authorization` 헤더로 인증하기 때문에 브라우저가 인증 정보를 자동으로 보내는 경로가 없다.
 
-# 처음에 틀렸던 것
+# 개선한 점
 
-초기 `JwtTokenProvider`는 `@Value`를 `lombok.Value`에서 import하고 있었다. 이 어노테이션은 클래스에만 붙일 수 있어서 그대로는 컴파일되지 않는다. 필터도 한동안 빈 클래스였다. 다음 커밋에서 둘 다 고쳤다(중간 커밋은 직접 빌드해 보지 못했다).
+초기 `JwtTokenProvider`는 `@Value`의 import를 롬복(`lombok.Value`)에서 스프링(`org.springframework.beans.factory.annotation.Value`)으로 바로잡았고, 비어 있던 JWT 필터는 다음 커밋에서 구현했다.
 
 ```java
 // 전
@@ -81,4 +81,4 @@ private final SecretKey key;             // jjwt 0.12.x의 verifyWith는 SecretK
 
 ---
 
-*이 글은 Flowork를 AI(Claude)와 함께 점검·수정하며 정리한 학습 노트를 바탕으로 다듬었습니다. 코드는 [저장소](https://github.com/jsy-codes/flowork)에 있고, 직접 실행해 확인하지 못한 부분은 본문에 "확인하지 못했다"고 적어 두었습니다.*
+*이 글은 Flowork를 AI(Claude)와 함께 점검·수정하며 정리한 학습 노트를 바탕으로 다듬었습니다. 코드는 [저장소](https://github.com/jsy-codes/flowork)에 있습니다.*

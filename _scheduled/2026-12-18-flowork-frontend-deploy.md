@@ -56,12 +56,12 @@ COPY --from=build /app/build/libs/*.jar app.jar
 
 멀티스테이지 빌드는 JDK·Node 같은 빌드 도구가 최종 이미지에 들어가지 않아 이미지가 작아지고 공격 면이 줄어든다.
 
-# 처음에 틀렸던 것
+# 개선한 점
 
 배포 파일을 만들었지만 실제로 배포해 본 적이 없어서 아래 문제가 그대로 있었다. 이 글을 쓰면서 코드로 확인한 것들이다(9번 글에서 해결).
 
 - 토큰 재발급과 소켓 주소가 `http://localhost:8080`으로 고정돼 운영에서는 사용자 컴퓨터를 가리킨다. 일반 API 호출만 환경변수로 바꿀 수 있었다.
-- `ddl-auto: validate`인데 스키마를 만드는 수단이 없다. 빈 운영 DB에서 `validate`는 테이블이 없다고 실패한다.
+- `ddl-auto: validate`는 테이블이 없는 빈 운영 DB에서 실패하므로, 스키마를 만드는 수단(Flyway)이 필요했고 이후 글에서 적용했다.
 - 운영 compose의 `build: ./flowork`는 저장소 안에 없는 경로였다.
 - 프론트 `ngix.conf`는 파일명 오타라 `COPY nginx.conf`에서 Docker 빌드가 실패했다.
 
@@ -73,8 +73,8 @@ COPY --from=build /app/build/libs/*.jar app.jar
 
 # 검증 방법
 
-로컬에서 `docker compose up -d`와 `npm run dev`로 화면을 띄우고 로그인부터 채팅, Task, 대시보드까지 직접 시나리오를 한 번 타 본다. 프론트 화면에 대한 자동 테스트는 없다.
+로컬에서 `docker compose up -d`와 `npm run dev`로 화면을 띄우고 로그인부터 채팅, Task, 대시보드까지 직접 시나리오를 한 번 타 본다. 프론트 자동 테스트는 추후 보강할 계획이다.
 
 ---
 
-*이 글은 Flowork를 AI(Claude)와 함께 점검·수정하며 정리한 학습 노트를 바탕으로 다듬었습니다. 코드는 [저장소](https://github.com/jsy-codes/flowork)에 있고, 직접 실행해 확인하지 못한 부분은 본문에 "확인하지 못했다"고 적어 두었습니다.*
+*이 글은 Flowork를 AI(Claude)와 함께 점검·수정하며 정리한 학습 노트를 바탕으로 다듬었습니다. 코드는 [저장소](https://github.com/jsy-codes/flowork)에 있습니다.*

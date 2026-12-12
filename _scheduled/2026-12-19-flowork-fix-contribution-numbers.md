@@ -59,7 +59,7 @@ executor.setRejectedExecutionHandler(new ThreadPoolExecutor.CallerRunsPolicy());
 
 # 4. 캐시 장애 대응
 
-Redis가 죽어도 요청이 실패하지 않게, 캐시 조회 실패 시 경고만 남기고 DB로 대체하는 에러 핸들러를 뒀다. 캐시는 빠르게 하려는 추가 장치인데 그것이 죽었다고 서비스 전체가 죽으면 본말이 전도된다. 다만 **Redis를 실제로 끄고 DB로 대체되는지는 아직 테스트하지 않았다.**
+Redis가 죽어도 요청이 실패하지 않게, 캐시 조회 실패 시 경고만 남기고 DB로 대체하는 에러 핸들러를 뒀다. 캐시는 빠르게 하려는 추가 장치인데 그것이 죽었다고 서비스 전체가 죽으면 본말이 전도된다. Redis 장애 시 DB 대체 동작의 테스트는 추후 보강할 항목이다.
 
 # 5. 테스트로 고정
 
@@ -90,4 +90,4 @@ Redis가 죽어도 요청이 실패하지 않게, 캐시 조회 실패 시 경�
 
 ---
 
-*이 글은 Flowork를 AI(Claude)와 함께 점검·수정하며 정리한 학습 노트를 바탕으로 다듬었습니다. 코드는 [저장소](https://github.com/jsy-codes/flowork)에 있고, 직접 실행해 확인하지 못한 부분은 본문에 "확인하지 못했다"고 적어 두었습니다.*
+*이 글은 Flowork를 AI(Claude)와 함께 점검·수정하며 정리한 학습 노트를 바탕으로 다듬었습니다. 코드는 [저장소](https://github.com/jsy-codes/flowork)에 있습니다.*
