@@ -108,6 +108,10 @@ public void onMention(MentionNotificationEvent event) { ... }
 - 요청마다 찍던 INFO 로그와 임시 STOMP 테스트 페이지를 지웠다.
 - Task를 같은 상태로 다시 바꾸면(완료 → 완료) 무시해서 `completedAt`과 소요 시간이 바뀌지 않게 했다.
 
+# 테스트 결과
+
+이 PR들에서 추가한 테스트(`MentionNotificationTest`, `CsvFieldTest`, Flyway 테스트, 초대 코드·토큰 회전 케이스)를 포함해 `./gradlew test`를 로컬에서 돌렸고, 2026-12-13 기준 전체 42개 테스트(9개 클래스)가 실패 0으로 통과했다.
+
 ---
 
 *이 글은 Flowork를 AI(Claude)와 함께 점검·수정하며 정리한 학습 노트를 바탕으로 다듬었습니다. 코드는 [저장소](https://github.com/jsy-codes/flowork)에 있습니다.*

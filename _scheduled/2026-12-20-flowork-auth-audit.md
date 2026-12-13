@@ -68,6 +68,10 @@ Spring Boot 4로 올라오면서 `ObjectMapper`가 `tools.jackson.databind`로, 
 
 Task 상태 전이 규칙, 초대 코드 없이 방에 들어오는 경로(다음 글에서 해결)가 이후 글에서 보강했다.
 
+# 테스트 결과
+
+수정 후 `./gradlew test` 전체가 2026-12-13 기준 42개 테스트 통과(실패 0)로 확인됐다.
+
 ---
 
 *이 글은 Flowork를 AI(Claude)와 함께 점검·수정하며 정리한 학습 노트를 바탕으로 다듬었습니다. 코드는 [저장소](https://github.com/jsy-codes/flowork)에 있습니다.*
